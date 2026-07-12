@@ -1,4 +1,0 @@
-module opensslWrapper {
-umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/grpc-binary/openssl-grpc-Wrapper/include"
-export *
-}

@@ -1,4 +1,0 @@
-module FirebaseAuthInternal {
-umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseAuth/Sources/Public"
-export *
-}

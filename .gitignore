@@ -1,0 +1,13 @@
+# Xcode build output
+DerivedData/
+DerivedDataVerify/
+build/
+*.xcresult
+
+# macOS
+.DS_Store
+
+# Xcode user state
+*.xcuserstate
+xcuserdata/
+

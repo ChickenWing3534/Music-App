@@ -1,4 +1,0 @@
-module abslWrapper {
-umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/abseil-cpp-binary/absl-Wrapper/include"
-export *
-}

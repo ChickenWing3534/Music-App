@@ -1,4 +1,0 @@
-module leveldb {
-umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/leveldb/include"
-export *
-}
