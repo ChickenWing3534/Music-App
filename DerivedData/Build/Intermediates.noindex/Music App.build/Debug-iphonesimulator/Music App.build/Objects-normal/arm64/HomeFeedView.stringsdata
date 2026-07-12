@@ -1,0 +1,16 @@
+{
+  "source": "/Users/ard/Desktop/Music App/Music App/Views/HomeFeedView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Home page",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 45
+        }
+      }
+    ]
+  },
+  "version": 1
+}

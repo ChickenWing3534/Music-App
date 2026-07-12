@@ -1,0 +1,48 @@
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/CurrentTimestamp.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.d"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.dia"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.o"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/CurrentTimestamp.swiftconstvalues"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/FunctionExpression.swift":
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/FunctionExpression.o"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/FunctionExpression.swiftconstvalues"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/FunctionExpression.swiftdeps"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/FunctionExpression.d"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/FunctionExpression.dia"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/Score.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/Score.d"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/Score.o"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/Score.dia"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/Score.swiftdeps"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/Score.swiftconstvalues"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/BooleanExpression/DocumentSearchExpressions.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.d"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.dia"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.swiftdeps"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/DocumentSearchExpressions.o"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/ErrorExpression.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.d"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.o"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.swiftdeps"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ErrorExpression.dia"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/MapExpression.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/MapExpression.d"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/MapExpression.swiftdeps"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/MapExpression.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/MapExpression.dia"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/MapExpression.o"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/RandomExpression.swift":
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/RandomExpression.o"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/RandomExpression.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/RandomExpression.dia"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/RandomExpression.d"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/RandomExpression.swiftconstvalues"
+"/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/Firestore/Swift/Source/SwiftAPI/Pipeline/Expressions/FunctionExpressions/ConditionalExpression.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.d"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.o"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.dia"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Firebase.build/Debug-iphonesimulator/FirebaseFirestore.build/Objects-normal/arm64/ConditionalExpression.swiftconstvalues"

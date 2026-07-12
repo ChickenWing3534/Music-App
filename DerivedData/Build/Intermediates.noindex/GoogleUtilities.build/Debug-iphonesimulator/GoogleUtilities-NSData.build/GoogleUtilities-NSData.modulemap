@@ -1,0 +1,4 @@
+module GoogleUtilities_NSData {
+umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/GoogleUtilities/GoogleUtilities/NSData+zlib/Public"
+export *
+}

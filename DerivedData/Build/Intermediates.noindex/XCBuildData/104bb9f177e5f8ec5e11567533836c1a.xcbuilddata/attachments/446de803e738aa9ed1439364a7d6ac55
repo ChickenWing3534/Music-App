@@ -1,0 +1,4 @@
+module grpcWrapper {
+umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/grpc-binary/grpc-Wrapper/include"
+export *
+}

@@ -1,0 +1,4 @@
+module FirebaseCoreExtension {
+umbrella "/Users/ard/Desktop/Music App/DerivedData/SourcePackages/checkouts/firebase-ios-sdk/FirebaseCore/Extension"
+export *
+}

@@ -1,0 +1,30 @@
+"/Users/ard/Desktop/Music App/Music App/Views/Components/ProjectMiniRow.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.d"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.swiftconstvalues"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.o"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.dia"
+"/Users/ard/Desktop/Music App/Music App/Views/Components/SettingMenuLabel.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.d"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.dia"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.swiftdeps"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.o"
+"/Users/ard/Desktop/Music App/Music App/Views/Components/ProjectPostCard.swift":
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.swiftconstvalues"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.d"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.o"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.dia"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.swiftdeps"
+"/Users/ard/Desktop/Music App/Music App/Views/Components/RecommendationRow.swift":
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.swiftdeps"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.swiftconstvalues"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.d"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.dia"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.o"
+"/Users/ard/Desktop/Music App/Music App/Views/Components/SearchBar.swift":
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.o"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.swiftconstvalues"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.dia"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.d"

@@ -1,0 +1,16 @@
+{
+  "source": "/Users/ard/Desktop/Music App/Music App/Views/Components/ProfileAvatarView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Profile photo",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 29
+        }
+      }
+    ]
+  },
+  "version": 1
+}

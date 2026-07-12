@@ -1,0 +1,30 @@
+"/Users/ard/Desktop/Music App/Music App/Views/ProfileView.swift":
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.swiftconstvalues"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.o"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.dia"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.d"
+"/Users/ard/Desktop/Music App/Music App/Views/NewProjectView.swift":
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.dia"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.swiftconstvalues"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.o"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.d"
+"/Users/ard/Desktop/Music App/Music App/Views/SignInView.swift":
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.swiftconstvalues"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.o"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.d"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.swiftdeps"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.dia"
+"/Users/ard/Desktop/Music App/Music App/Views/ResetPasswordView.swift":
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.d"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.dia"
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.swiftdeps"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.o"
+"/Users/ard/Desktop/Music App/Music App/Views/ProfileSetupView.swift":
+  swift-dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.swiftdeps"
+  const-values: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.swiftconstvalues"
+  diagnostics: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.dia"
+  object: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.o"
+  dependencies: "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.d"

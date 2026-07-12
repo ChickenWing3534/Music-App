@@ -1,0 +1,16 @@
+{
+  "source": "/Users/ard/Desktop/Music App/Music App/Views/Components/WaveformView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Audio waveform",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 20
+        }
+      }
+    ]
+  },
+  "version": 1
+}

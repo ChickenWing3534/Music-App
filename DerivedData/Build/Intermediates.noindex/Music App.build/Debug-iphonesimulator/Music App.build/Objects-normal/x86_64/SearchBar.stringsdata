@@ -1,0 +1,16 @@
+{
+  "source": "/Users/ard/Desktop/Music App/Music App/Views/Components/SearchBar.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Search projects",
+        "location": {
+          "startingColumn": 23,
+          "startingLine": 10
+        }
+      }
+    ]
+  },
+  "version": 1
+}

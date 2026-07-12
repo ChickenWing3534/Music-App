@@ -1,0 +1,418 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music App-master.dia",
+    "emit-module-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music App-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music App-master-emit-module.dia",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music App-master.swiftdeps"
+  },
+  "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/AppStage.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppStage~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/AuthMode.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthMode~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/ContactMethod.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContactMethod~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/ProjectPost.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPost~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/SocialTab.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialTab~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Models/UserProfile.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/UserProfile~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Music_AppApp.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/Music_AppApp~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/AppViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/AuthViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/HomeFeedViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/NewProjectViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/ProfileSetupViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/ViewModels/SocialMainViewModel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainViewModel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/AuthView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/CollabsView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabsView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/AppBackground.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AppBackground~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/AuthField.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthField~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/AuthSecureField.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/AuthSecureField~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/ButtonStyles.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ButtonStyles~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/CollabPlayerCard.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/CollabPlayerCard~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/FormMenu.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/FormMenu~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/InstrumentChip.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/InstrumentChip~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/ProfileAvatarView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileAvatarView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/ProfileInfoRow.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileInfoRow~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/ProjectMiniRow.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectMiniRow~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/ProjectPostCard.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProjectPostCard~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/RecommendationRow.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/RecommendationRow~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/SearchBar.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SearchBar~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/SettingMenuLabel.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SettingMenuLabel~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/Components/WaveformView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WaveformView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/ContentView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/HomeFeedView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/HomeFeedView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/NewProjectView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/NewProjectView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/ProfileSetupView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileSetupView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/ProfileView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ProfileView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/ResetPasswordView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/ResetPasswordView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/SignInView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignInView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/SignUpView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SignUpView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/SocialMainView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/SocialMainView~partial.swiftmodule"
+  },
+  "/Users/ard/Desktop/Music App/Music App/Views/WelcomeView.swift" : {
+    "const-values" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.swiftconstvalues",
+    "dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.d",
+    "diagnostics" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.dia",
+    "index-unit-output-path" : "/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.o",
+    "llvm-bc" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.bc",
+    "object" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.o",
+    "swift-dependencies" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView.swiftdeps",
+    "swiftmodule" : "/Users/ard/Desktop/Music App/DerivedData/Build/Intermediates.noindex/Music App.build/Debug-iphonesimulator/Music App.build/Objects-normal/arm64/WelcomeView~partial.swiftmodule"
+  }
+}
